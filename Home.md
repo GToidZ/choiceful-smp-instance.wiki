@@ -10,3 +10,8 @@ Some of the mods we are centered around:
 We tried to respect our three pillars that make up SMP: Exploration, Challenge and Cooperation. Also, provided mods to further enhance the gameplay experience of everyone in the server while trying to be as minimal as possible.
 
 See other pages for highlighted mods information and tutorials.
+
+---
+
+## Useful Tips
+* Whenever you need to check recipes in game, always use [JEI](https://github.com/GToidZ/choiceful-smp-instance/wiki/Quality-of-Life#JEI).
