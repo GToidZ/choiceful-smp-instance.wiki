@@ -1,7 +1,7 @@
-# Foreword
+## Foreword
 Farmer's Delight expands on the cuisine and cultivation in Minecraft. Adding new food recipes and the way you cook them in-game. If you're looking to become an aspiring chef in the server. Farmer's Delight is a great starting point!
 
-# Getting Started
+## Getting Started
 You can follow the advancements in-game or read below.
 
 To get started with Farmer's Delight, you should make a knife (from desired material) and a cutting board. Knives are basically both cooking and scavenging tools. 
