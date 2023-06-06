@@ -17,6 +17,7 @@ Or check out some [tutorial videos](https://www.youtube.com/watch?v=jlvW8jAUU_U&
 Or read from here on (?). Below are essential resources you should collect in-game. You should collect lots of them because, you need to craft/make machinery.
 * Wood: Most starting blocks and machinery uses wood.
 * Andesite: To make andesite alloy and make basic machine parts.
+* Iron: To make some machinery and andesite alloy.
 * Kelp: To make conveyer belts.
 * Copper: One of the components for Brass.
 * Zinc: To make some machines and another component for Brass.
