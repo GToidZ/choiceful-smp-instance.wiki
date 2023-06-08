@@ -15,3 +15,5 @@ See other pages for highlighted mods information and tutorials.
 
 ## Useful Tips
 * Whenever you need to check recipes in game, always use [JEI](https://github.com/GToidZ/choiceful-smp-instance/wiki/Quality-of-Life#JEI).
+
+* Make sure to collect small little things on ground from Twigs mod, as they can be crafted into essential resources too.
