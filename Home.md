@@ -1,5 +1,11 @@
 **Welcome to the wiki for Choiceful SMP!**
 
+---
+
+Regarding the recent incident that compromised certain mods and released malware in CurseForge, please read: [[CurseForge Summary]]
+
+---
+
 **Choiceful SMP** is a Minecraft survival server with focus on playing your own way. We encourage interactions between players and building your own fun. We tried our best to make the modpack as Vanilla+ as possible.
 
 Some of the mods we are centered around:
